@@ -1,0 +1,5 @@
+ID,name,address,city,capacity,type,amenities,hourlyRate,contactPerson,phone,isActive
+V2000000-0000-0000-0000-000000000001,FutureTech Convention Center,Electronic City,Bengaluru,2500,Auditorium,WiFi-Parking-AC-Cafeteria,6500.00,Arun Mehta,9411000001,true
+V2000000-0000-0000-0000-000000000002,Innovation Hub Conference Hall,Hinjewadi,Pune,750,ConferenceHall,WiFi-Projector-AC-VideoConferencing,2500.00,Megha Sharma,9411000002,true
+V2000000-0000-0000-0000-000000000003,Business Excellence Center,Infopark,Kochi,400,SeminarHall,WiFi-Projector-AC-Parking,1800.00,Rahul Nair,9411000003,true
+V2000000-0000-0000-0000-000000000004,Global Virtual Events Platform,,Virtual,15000,Virtual,Recording-Chat-Polls-Q&A-LiveStreaming,750.00,Support Team,9411000004,true

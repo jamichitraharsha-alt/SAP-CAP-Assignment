@@ -1,0 +1,5 @@
+ID,name,company,phone,email,address,city,pincode,gstNumber,tier
+C2000000-0000-0000-0000-000000000001,Rahul Verma,Verma Technologies,9611000001,rahul@vermatech.com,101 Tech Park,Bengaluru,560001,29AAACV1234D1Z7,Premium
+C2000000-0000-0000-0000-000000000002,Kavita Sharma,Sharma Solutions,9611000002,kavita@sharmasolutions.com,55 Business Avenue,Pune,411001,27BBBCD5678E2Z8,Enterprise
+C2000000-0000-0000-0000-000000000003,Arjun Reddy,Reddy Industries,9611000003,arjun@reddyind.com,88 Industrial Road,Vijayawada,520001,37CCCDD9012F3Z9,Regular
+C2000000-0000-0000-0000-000000000004,Meera Nair,Nair Exports,9611000004,meera@nairexports.com,23 Harbour Street,Kochi,682001,32DDDEE3456G4Z1,Premium

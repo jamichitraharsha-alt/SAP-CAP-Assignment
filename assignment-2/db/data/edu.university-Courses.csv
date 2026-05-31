@@ -1,0 +1,7 @@
+code,title,description,credits,maxStudents,currentEnrolled,semester,departmentCode,professorId,schedule,roomNumber,isActive
+AI101,Introduction to Artificial Intelligence,Basics of AI and machine learning,4,80,65,1,AI,60000000-0000-0000-0000-000000000006,MWF 08:00-09:00,D101,true
+AI201,Machine Learning,Supervised and unsupervised learning,4,60,52,2,AI,60000000-0000-0000-0000-000000000007,TTH 09:00-10:30,D102,true
+CY101,Cyber Security Fundamentals,Network and information security concepts,3,50,42,1,CY,60000000-0000-0000-0000-000000000008,MWF 10:00-11:00,E101,true
+CY301,Ethical Hacking,Penetration testing and vulnerability assessment,4,45,35,3,CY,60000000-0000-0000-0000-000000000009,TTH 13:00-14:30,E102,true
+DS101,Data Science Essentials,Introduction to data analysis and visualization,4,70,58,1,DS,60000000-0000-0000-0000-000000000010,MWF 11:00-12:00,F101,true
+DS201,Big Data Analytics,Processing large-scale datasets,4,55,48,2,DS,60000000-0000-0000-0000-000000000011,TTH 15:00-16:30,F102,true

@@ -1,0 +1,5 @@
+ID,name,floor,head,capacity,phone,isActive
+12000000-0000-0000-0000-000000000001,Dermatology,5,Dr. Anil Kumar,28,040-5555,true
+12000000-0000-0000-0000-000000000002,Ophthalmology,2,Dr. Kavya Nair,22,040-6666,true
+12000000-0000-0000-0000-000000000003,Gastroenterology,3,Dr. Rahul Verma,26,040-7777,true
+12000000-0000-0000-0000-000000000004,Endocrinology,4,Dr. Sneha Reddy,18,040-8888,true

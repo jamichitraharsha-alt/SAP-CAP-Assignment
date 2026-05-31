@@ -1,0 +1,6 @@
+ID,eventId,attendeeEmail,overallRating,contentRating,venueRating,speakerRating,comment,submittedAt
+FB100000-0000-0000-0000-000000000001,EV100000-0000-0000-0000-000000000001,akash.reddy@gmail.com,4.8,5.0,4.5,4.9,Outstanding conference with excellent keynote sessions,2026-07-12T09:30:00
+FB100000-0000-0000-0000-000000000002,EV100000-0000-0000-0000-000000000001,megha.sharma@gmail.com,4.2,4.6,3.8,4.4,Great content and networking opportunities,2026-07-12T10:15:00
+FB100000-0000-0000-0000-000000000003,EV100000-0000-0000-0000-000000000002,rahul.verma@gmail.com,5.0,5.0,4.8,5.0,Very practical workshop with hands-on exercises,2026-08-06T08:45:00
+FB100000-0000-0000-0000-000000000004,EV100000-0000-0000-0000-000000000003,priya.nair@gmail.com,4.1,4.3,4.0,4.2,Useful seminar with actionable business insights,2026-09-12T18:00:00
+FB100000-0000-0000-0000-000000000005,EV100000-0000-0000-0000-000000000004,arjun.patel@gmail.com,4.7,4.9,4.5,4.8,Excellent webinar and very informative speakers,2026-10-20T14:00:00

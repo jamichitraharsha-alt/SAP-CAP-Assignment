@@ -1,0 +1,7 @@
+ID,firstName,lastName,email,phone,departmentCode,designation,joinDate,salary,officeRoom,isActive
+60000000-0000-0000-0000-000000000006,Anil,Varma,anil.varma@university.edu,9811000001,AI,Professor,2012-06-15,135000.00,D201,true
+60000000-0000-0000-0000-000000000007,Priya,Nair,priya.nair@university.edu,9811000002,DS,Associate Professor,2016-08-20,115000.00,F301,true
+60000000-0000-0000-0000-000000000008,Kiran,Reddy,kiran.reddy@university.edu,9811000003,CY,Professor,2011-01-10,128000.00,E202,true
+60000000-0000-0000-0000-000000000009,Meera,Joshi,meera.joshi@university.edu,9811000004,CY,Assistant Professor,2019-07-01,85000.00,E203,true
+60000000-0000-0000-0000-000000000010,Arjun,Patel,arjun.patel@university.edu,9811000005,DS,Professor,2014-03-12,125000.00,F302,true
+60000000-0000-0000-0000-000000000011,Sneha,Kapoor,sneha.kapoor@university.edu,9811000006,AI,Assistant Professor,2020-09-01,90000.00,D202,true
